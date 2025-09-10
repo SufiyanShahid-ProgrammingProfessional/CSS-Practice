@@ -1,0 +1,82 @@
+/* --- Universal selector --- */
+    * {
+      margin: 6px;
+      padding: 4px;
+    }
+
+    /* --- Type selectors --- */
+    h1 {
+      color: #ffffff;
+      background-color: #2a6f97;
+      padding: 8px;
+      border: 2px solid #1f4f66;
+    }
+
+    p {
+      /* basic paragraph appearance via type selector */
+      color: #333333;
+      background-color: transparent;
+      padding: 4px;
+      margin: 4px;
+    }
+
+    /* --- ID selector --- */
+    #first {
+      color: #1f1f1f;
+      background-color: #e8f6f9;
+      padding: 6px;
+      border: 1px solid #c7e8ef;
+      opacity: 0.95;
+    }
+
+    /* --- Class selector --- */
+    .note {
+      color: #0a0a0a;
+      background-color: #fff7e6;
+      padding: 6px;
+      border: 1px solid #f2d9a7;
+    }
+
+    .highlight {
+      color: #042a2b;
+      background-color: #d3f0ef;
+      padding: 6px;
+      border: 1px solid #a9dedb;
+    }
+
+    /* --- Child selector (direct child) --- */
+    .box > .child {
+      color: #111111;
+      background-color: #f0f0f0;
+      padding: 6px;
+      border: 1px solid #dddddd;
+    }
+
+    /* --- Descendant selector --- */
+    .container p {
+      /* ensures paragraphs inside .container inherit a consistent look */
+      color: #333333;
+      background-color: transparent;
+      padding: 4px;
+      margin: 4px;
+    }
+
+    /* --- Adjacent sibling selector --- */
+    .special + p {
+      /* styles the paragraph immediately after a .special paragraph */
+      color: #ffffff;
+      background-color: #6c757d;
+      padding: 6px;
+      border: 1px solid #5a646b;
+    }
+
+    /* --- General sibling selector --- */
+    .intro ~ p {
+      /* styles all paragraph siblings that come after the element with class "intro" */
+      color: #222222;
+      background-color: #f7fbff;
+      padding: 5px;
+      margin: 4px;
+      border: 1px solid #e0eef9;
+    }
+    

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>CSS Practice — Student Exercise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>CSS Practice — Student Exercise</h1>
+
+    <!-- ID + class 'intro' used so general sibling selector applies to following paragraphs -->
+    <p id="first" class="intro">Paragraph 1 — This is a practice paragraph. Student is testing selectors and properties learned in class.</p>
+
+    <p class="note">Paragraph 2 — Practice: using class selector (.note) to change background and border.</p>
+
+    <p class="special">Paragraph 3 — This paragraph has class "special". The next paragraph will demonstrate adjacent sibling selector.</p>
+
+    <p>Paragraph 4 — This paragraph immediately follows .special, so it is styled by the adjacent sibling selector (.special + p).</p>
+
+    <div class="box">
+      <div class="child">
+        <p>Paragraph 5 — Inside .box > .child to demonstrate child selector effect on the container element.</p>
+      </div>
+    </div>
+
+    <p class="highlight">Paragraph 6 — Highlighted with .highlight class to show class selector again.</p>
+
+    <p class="note">Paragraph 7 — Another .note paragraph to show repeated class styling.</p>
+
+    <p class="special">Paragraph 8 — Another special paragraph; again its adjacent sibling (next p) will be styled differently.</p>
+
+    <p>Paragraph 9 — Follows Paragraph 8; adjacent sibling rule applies to this one.</p>
+
+    <p>Paragraph 10 — Generic paragraph to show descendant and general sibling rules in action.</p>
+
+    <p>Paragraph 11 — More practice content; observe background, border and opacity used across rules.</p>
+
+    <p>Paragraph 12 — Final practice paragraph. Student can edit texts to experiment with selectors and see changes.</p>
+  </div>
+</body>
+</html>
